@@ -1,0 +1,2 @@
+/api/* http://johanainv2api.runasp.net/:splat 200
+/* /index.html 200
